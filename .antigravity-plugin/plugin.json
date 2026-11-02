@@ -1,0 +1,5 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "narva",
+  "description": "Make faceless YouTube videos and Shorts from a topic or script, then publish to YouTube."
+}

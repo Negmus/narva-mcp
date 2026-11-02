@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "narva": {
+      "type": "http",
+      "url": "https://narva.app/mcp"
+    }
+  }
+}

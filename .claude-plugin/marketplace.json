@@ -1,0 +1,17 @@
+{
+  "name": "narva-mcp",
+  "owner": {
+    "name": "Narva",
+    "email": "support@narva.app"
+  },
+  "metadata": {
+    "description": "The Narva plugin: its hosted MCP server plus a skill for making faceless YouTube videos."
+  },
+  "plugins": [
+    {
+      "name": "narva",
+      "source": "./",
+      "description": "Make faceless YouTube videos and Shorts from a topic or script, then publish to YouTube."
+    }
+  ]
+}

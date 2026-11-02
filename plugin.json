@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "narva",
+  "version": "1.0.0",
+  "description": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos and publish them to your YouTube channel.",
+  "author": {
+    "name": "Narva",
+    "email": "support@narva.app",
+    "url": "https://narva.app"
+  },
+  "homepage": "https://narva.app",
+  "repository": "https://github.com/Negmus/narva-mcp",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "faceless-video",
+    "video-generation",
+    "youtube-automation",
+    "youtube-shorts",
+    "text-to-video",
+    "ai-video"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Narva",
+        "shortDescription": "Faceless YouTube videos from a topic or script",
+        "longDescription": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos and publish them to your YouTube channel. Everything happens in your own Narva account; nothing is published without your say.",
+        "developerName": "Narva",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://narva.app",
+        "privacyPolicyURL": "https://narva.app/privacy",
+        "termsOfServiceURL": "https://narva.app/terms",
+        "supportURL": "mailto:support@narva.app",
+        "defaultPrompt": [
+          "Make a 10-minute history documentary about the fall of Constantinople",
+          "Turn this script into a YouTube video",
+          "Cut a Short from my latest video"
+        ],
+        "brandColor": "#0A0A0B",
+        "brandColorDark": "#F4F4F5",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.png",
+        "screenshots": []
+      }
+    }
+  }
+}

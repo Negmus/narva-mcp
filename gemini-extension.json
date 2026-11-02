@@ -1,0 +1,10 @@
+{
+  "name": "narva",
+  "version": "1.0.0",
+  "description": "Make faceless YouTube videos and Shorts from a topic or script, then publish to YouTube.",
+  "mcpServers": {
+    "narva": {
+      "httpUrl": "https://narva.app/mcp"
+    }
+  }
+}

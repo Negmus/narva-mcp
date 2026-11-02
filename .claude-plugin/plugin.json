@@ -1,0 +1,24 @@
+{
+  "name": "narva",
+  "displayName": "Narva",
+  "version": "1.0.0",
+  "description": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos and publish them to your YouTube channel.",
+  "author": {
+    "name": "Narva",
+    "email": "support@narva.app",
+    "url": "https://narva.app"
+  },
+  "homepage": "https://narva.app",
+  "repository": "https://github.com/Negmus/narva-mcp",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "faceless-video",
+    "video-generation",
+    "youtube-automation",
+    "youtube-shorts",
+    "text-to-video",
+    "ai-video"
+  ],
+  "mcpServers": "./.mcp.json"
+}
