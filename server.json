@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.narva/mcp",
   "title": "Narva",
-  "description": "Make faceless YouTube videos and Shorts from a topic or script, then publish to YouTube.",
-  "version": "1.0.1",
+  "description": "Make faceless videos and Shorts for YouTube from a topic, script or voiceover: narration, visuals, captions, music.",
+  "version": "1.0.2",
   "websiteUrl": "https://narva.app",
   "repository": {
     "url": "https://github.com/Negmus/narva-mcp",

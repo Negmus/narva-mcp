@@ -2,15 +2,15 @@
 
 # Narva MCP server
 
-[Narva](https://narva.app) makes faceless YouTube videos: give it a topic, a finished script or a recorded voiceover and it delivers a ready-to-upload video or Short, with the script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions, music and thumbnails. Then it publishes to your YouTube channel, now or scheduled.
+[Narva](https://narva.app) makes faceless YouTube videos: give it a topic, a finished script or a recorded voiceover and it delivers a ready-to-upload video or Short, with the script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions, music and thumbnails. You download the MP4 or publish it to YouTube yourself from the Narva web app.
 
-This repository holds the public manifests for Narva's hosted MCP server, so Claude, ChatGPT, Cursor or any MCP client can make and publish videos for you mid-conversation.
+This repository holds the public manifests for Narva's hosted MCP server, so Claude, ChatGPT, Cursor or any MCP client can make videos for you mid-conversation. The MCP server has no access to YouTube.
 
 - **Server URL:** `https://narva.app/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a personal access token for headless agents
 - **Requires:** a Narva account with a plan (from $29/month). Videos cost credits (about 16 per finished minute of long video); the cost is shown before rendering.
 
-Try: *"Make a 10-minute documentary about the Great Emu War in a dark documentary style and publish it to my channel tomorrow at 6pm."*
+Try: *"Make a 10-minute documentary about the Great Emu War in a dark documentary style."*
 
 ## Install
 
@@ -134,10 +134,9 @@ Everything is scoped to the signed-in user's own account and videos.
 
 | Tool | Kind | What it does |
 |---|---|---|
-| `get_account` | read | Credits, plan, price per minute and connected YouTube channels |
+| `get_account` | read | Credits, plan and price per minute |
 | `list_options` | read | Formats, niches, tones, languages, visual and caption styles, music moods, voices |
 | `list_videos` / `get_video` | read | Your videos with status, progress, cost, script, scenes, download and editor links |
-| `list_youtube_channels` | read | Channels connected for publishing |
 | `create_video` | write | Start a video from a topic or a script; on autopilot it renders by itself |
 | `update_script` | write | Replace the script of a video that has not been rendered yet |
 | `plan_video` | write | Cut the script into scenes and direct them; shows the exact credit cost |
@@ -145,10 +144,9 @@ Everything is scoped to the signed-in user's own account and videos.
 | `edit_scene` | write | Change one scene's line, image or motion graphic |
 | `edit_video` | write | Describe a change in words; Narva proposes the edits, then applies them |
 | `create_short_from_video` | write | Turn a finished long video into a 9:16 Short |
-| `publish_to_youtube` | write | Upload to your channel now or scheduled, with title, description, tags and thumbnail |
-| `delete_video` | write | Delete a video and its files (not copies already on YouTube) |
+| `delete_video` | write | Delete a video and its files |
 
-Every tool carries `readOnlyHint`, `destructiveHint`, `openWorldHint` and `idempotentHint` annotations. Rendering spends credits and publishing posts public content, so the server tells the assistant to confirm both with you first.
+Every tool carries `readOnlyHint`, `destructiveHint`, `openWorldHint` and `idempotentHint` annotations. Rendering spends credits, so the server tells the assistant to confirm the cost with you first.
 
 ## What is in this repository
 
@@ -163,4 +161,4 @@ The server itself is part of the Narva web application and is not open source. T
 
 ## Privacy Policy
 
-The server only reads and writes the signed-in user's own Narva data, and publishes to YouTube only the channels the user connected. Privacy policy: https://narva.app/privacy. Terms: https://narva.app/terms. Support: support@narva.app.
+The server only reads and writes the signed-in user's own Narva data. It offers no YouTube data or YouTube functionality: channels and publishing stay in the Narva web app. Privacy policy: https://narva.app/privacy. Terms: https://narva.app/terms. Support: support@narva.app.

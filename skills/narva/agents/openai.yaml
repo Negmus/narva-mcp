@@ -1,4 +1,4 @@
 interface:
   display_name: "Narva"
   short_description: "Faceless YouTube videos from a topic or script"
-  default_prompt: "Use Narva to make a faceless YouTube video about a topic, turn my script into a video, or publish a finished video to my channel."
+  default_prompt: "Use Narva to make a faceless YouTube video about a topic, turn my script into a video, or cut a Short from a finished video."

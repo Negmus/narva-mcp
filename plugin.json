@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "narva",
   "version": "1.0.0",
-  "description": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos and publish them to your YouTube channel.",
+  "description": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos; you download them or publish them to YouTube yourself from the Narva web app.",
   "author": {
     "name": "Narva",
     "email": "support@narva.app",
@@ -25,7 +25,7 @@
       "interface": {
         "displayName": "Narva",
         "shortDescription": "Faceless YouTube videos from a topic or script",
-        "longDescription": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos and publish them to your YouTube channel. Everything happens in your own Narva account; nothing is published without your say.",
+        "longDescription": "Narva turns a topic, a script or a voiceover into a finished faceless YouTube video or Short: script, natural AI narration in 32 languages, AI visuals in 12 styles with camera moves, real archive footage, animated maps and charts, word-synced captions and music. Your assistant can create, review, edit and render videos; you download them or publish them to YouTube yourself from the Narva web app. Everything happens in your own Narva account. The MCP server has no access to YouTube.",
         "developerName": "Narva",
         "category": "Productivity",
         "capabilities": [
